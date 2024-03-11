@@ -9,7 +9,7 @@ Edit this page and add notes from a meeting at the end. Put meeting date on firs
 Topics:
 
 - web app or mobile app
-- research - existing apps/projects
+- research - existing apps/projects, how they work etc
 - team organization
 
 Decisions:
@@ -20,7 +20,7 @@ Decisions:
     - https://github.com/IDEA-Research/T-Rex
 - team meetings on discord
 - using GitHub as code repository and knowledge repository (wiki)
-- @krami is afk
+- @michalkr52 is afk
 - coding tasks will be noted in issues, research tasks - in meeting notes and results as wiki page
 
 Tasks:
