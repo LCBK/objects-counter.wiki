@@ -22,3 +22,7 @@ Decisions:
 - using GitHub as code repository and knowledge repository (wiki)
 - @krami is afk
 - coding tasks will be noted in issues, research tasks - in meeting notes and results as wiki page
+
+Tasks:
+
+- research existing solutions
