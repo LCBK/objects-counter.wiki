@@ -20,7 +20,6 @@ Decisions:
     - https://github.com/IDEA-Research/T-Rex
 - team meetings on discord
 - using GitHub as code repository and knowledge repository (wiki)
-- @michalkr52 is afk
 - coding tasks will be noted in issues, research tasks - in meeting notes and results as wiki page
 
 Tasks:
