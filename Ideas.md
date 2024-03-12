@@ -1,6 +1,6 @@
 ## Objectives
 
-1. Optimize app accessibility for rapid user access.
+1. App should be quick to use.
 
 2. Design the app mainly for mobile phone users.
 
