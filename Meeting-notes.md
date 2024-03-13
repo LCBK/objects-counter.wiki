@@ -44,4 +44,4 @@ First meeting with the supervisor - general ideas, background of the project, or
     7. Conclusion
 - deadline: 10/12/2024
 - should have programming done by the end of October, November - thesis
-- PWA, search for what web can do
+- maybe PWA, search for what web can do
