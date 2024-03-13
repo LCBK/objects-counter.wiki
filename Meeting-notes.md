@@ -25,3 +25,23 @@ Decisions:
 Tasks:
 
 - research existing solutions
+
+# 13.03.2024
+
+First meeting with the supervisor - general ideas, background of the project, organizational advices
+
+- idea: photo before and after a game, output: all elements are present or some are missing
+- game is only an example, may change topic
+- first iteration: some elements from different classes with known quantity
+- second thread of the project: how to add new topics, games etc.
+- thesis:
+    1. Introduction
+    2. Analysis
+    3. 3/4 pages about roles, tasks descriptions and who did what
+    4. Methodics and team work
+    5. Technologies (eg pytorch - what it is, why is it used here)
+    6. Final product
+    7. Conclusion
+- deadline: 10/12/2024
+- should have programming done by the end of October, November - thesis
+- PWA, search for what web can do
