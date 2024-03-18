@@ -46,3 +46,11 @@ First meeting with the supervisor - general ideas, background of the project, or
 - should have programming done by the end of October, November - thesis
 - maybe PWA, search for what web can do
 - next meeting 27.03.2024 19:30
+
+# 18.03.2024
+
+First iteration plan.
+
+- we need research about PWA
+- architecture: model and database, UI communicates with backend via API
+- saving results for some time (cache for example) referenced via for example hash
