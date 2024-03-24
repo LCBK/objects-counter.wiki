@@ -39,3 +39,12 @@
 - Let the user input desired quantities of different object classes
   - The app should check if the quantities match
   - The user should be presented with the comparison result
+
+## Progressive web apps
+
+We've decided to make the app as a PWA. This solution will make the app more accessible, while still being sufficient for our needs (using the device's camera, etc.).
+
+There's a lot of useful tips and guidelines available:
+
+- [Progressive web apps | Mozilla MDN](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)
+- [Best practices for WPAs | Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-edge/progressive-web-apps-chromium/how-to/best-practices)
