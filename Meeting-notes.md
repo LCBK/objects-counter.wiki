@@ -54,3 +54,11 @@ First iteration plan.
 - we need research about PWA
 - architecture: model and database, UI communicates with backend via API
 - saving results for some time (cache for example) referenced via for example hash
+
+#  27.03.2024
+
+ML research - meeting with supervisor
+
+- two team members will research two approaches to ML aspect - single shot and multiple shots learning
+- next meeting - 10/04/2024 19:30
+- found a book on the topic "Hands-On One-shot Learning with Python" (available on O'Reilly)
