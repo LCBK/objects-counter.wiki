@@ -1,4 +1,4 @@
-# T-Rex: Counting by Visual Prompting
+# [T-Rex: Counting by Visual Prompting](https://github.com/IDEA-Research/T-Rex)
 T-Rex is trying to overcome limitations in existing solutions such as:
 - **Density map regression task**: less intuitive visualization - makes it difficult for users to assess the accuracy.
 - **Closed-set detection task**: limited by the fixed categories -  requires data re-collection and re-training efforts for novel categories.
