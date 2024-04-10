@@ -1,6 +1,7 @@
 # Books
 
-- ...
+- [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3rd Edition](https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/)
+- [Hands-On One-shot Learning with Python](https://www.oreilly.com/library/view/hands-on-one-shot-learning/9781838825461/)
 
 # [T-Rex: Counting by Visual Prompting](https://github.com/IDEA-Research/T-Rex)
 T-Rex is trying to overcome limitations in existing solutions such as:
