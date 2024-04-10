@@ -1,3 +1,5 @@
+Page for creating annotations for custom datasets: https://app.cvat.ai/auth/login
+
 **Dice:**
 
 https://storage.googleapis.com/openimages/web/visualizer/index.html?type=detection&set=train&c=%2Fm%2F029b3
