@@ -62,3 +62,10 @@ ML research - meeting with supervisor
 - two team members will research two approaches to ML aspect - single shot and multiple shots learning
 - next meeting - 10/04/2024 19:30
 - found a book on the topic "Hands-On One-shot Learning with Python" (available on O'Reilly)
+
+# 08.05.2024
+
+ML resarch results - YOLO v8
+
+- next meeting - 29/05/2024 20:30
+- TODO: further experiments: add some constraints (eg white background) to have working app and then work on removing them, if the whole team is not needed work on UI and communication interface
