@@ -55,7 +55,7 @@ First iteration plan.
 - architecture: model and database, UI communicates with backend via API
 - saving results for some time (cache for example) referenced via for example hash
 
-#  27.03.2024
+# 27.03.2024
 
 ML research - meeting with supervisor
 
@@ -63,9 +63,28 @@ ML research - meeting with supervisor
 - next meeting - 10/04/2024 19:30
 - found a book on the topic "Hands-On One-shot Learning with Python" (available on O'Reilly)
 
+# 10.04.2024
+
+ML research, one team member sick
+
 # 08.05.2024
 
 ML resarch results - YOLO v8
 
 - next meeting - 29/05/2024 20:30
 - TODO: further experiments: add some constraints (eg white background) to have working app and then work on removing them, if the whole team is not needed work on UI and communication interface
+
+# 05.06.2024
+
+first tries with model, UI and backend with upload and basic (mocked) response
+
+- next meeting - 19.06.2024
+- TODO: database (begin with sqlite), user results history, improve the model
+
+# 19.06.2024
+
+Project progress - user authentication, bounding boxes in UI, model
+
+- next meeting - 17/07/2024 20:30
+- confirm one week before
+- next main goal: integrate UI, backend and the model
