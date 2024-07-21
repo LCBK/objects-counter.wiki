@@ -88,3 +88,19 @@ Project progress - user authentication, bounding boxes in UI, model
 - next meeting - 17/07/2024 20:30
 - confirm one week before
 - next main goal: integrate UI, backend and the model
+
+# 21.07.2024
+
+Program flow:
+
+1. User sends an image
+2. User picks at least one point for the background and sends them to the server
+    - selection types: positive/negative
+    - sent in form of tuples, px
+    - can be done meanwhile the client is sending the input image
+3. Server responds with a selected background
+    - format: mask that's the same size as the image, 0 false, 1 true
+4. User can optionally make changes in their selection (goes back to step 2., the server responds with a new background)
+5. User confirms their selection with the server
+6. Server responds with a result
+    - first without classes
