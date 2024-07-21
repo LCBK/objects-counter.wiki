@@ -85,7 +85,7 @@ first tries with model, UI and backend with upload and basic (mocked) response
 
 Project progress - user authentication, bounding boxes in UI, model
 
-- next meeting - 17/07/2024 20:30
+- next meeting - ~17/07/2024 20:30~ 24/07/2024 19:00
 - confirm one week before
 - next main goal: integrate UI, backend and the model
 
