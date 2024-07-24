@@ -104,3 +104,17 @@ Program flow:
 5. User confirms their selection with the server
 6. Server responds with a result
     - first without classes
+
+# 24.07.2024
+
+Project progress
+
+TODO:
+
+- consider non-relational db for data storage
+- UX
+- experiments with real life datasets
+- finish work on user accounts
+- consider possibility of counting sum of several photos
+
+Next meeting: 21/08/2024 19:00 - confirm one week before
